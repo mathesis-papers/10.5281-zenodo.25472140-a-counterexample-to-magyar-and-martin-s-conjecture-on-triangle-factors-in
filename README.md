@@ -5,13 +5,15 @@
 We refute Magyar and Martin's Conjecture 5.1 (arXiv:1605.06647v1, §5, p. 21) by forcing the blow-up sizes that admit triangle factors to be the positive sums of twos and threes. The resulting balanced tripartite graph has 33 vertices and no triangle factor, yet every uniform blow-up of size at least two has one. More generally, every additive submonoid of the nonnegative integers occurs as the set of admissible sizes, with zero adjoined. We give a construction linear in the total binary length of the generators. Every such set also occurs with minimum degree into each other part arbitrarily close to two thirds of the part size from below.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25472141](https://doi.org/10.5281/zenodo.25472141)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25472140](https://doi.org/10.5281/zenodo.25472140)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [magyar-martin-consecutive-blow-up-triangle-factors](https://mathesis-omega-research.apps.chrono-ai.fun/papers/magyar-martin-consecutive-blow-up-triangle-factors?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). A counterexample to Magyar and Martin's conjecture on triangle factors in consecutive blow-ups. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/magyar-martin-consecutive-blow-up-triangle-factors?version=1
+Haobo Ma, Wenlin Zhang (2026). A counterexample to Magyar and Martin's conjecture on triangle factors in consecutive blow-ups. Mathesis, version 1. https://doi.org/10.5281/zenodo.25472141
 
 ## Statement progress
 
