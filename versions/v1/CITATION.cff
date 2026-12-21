@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "A counterexample to Magyar and Martin's conjecture on triangle factors in consecutive blow-ups"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-21"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/magyar-martin-consecutive-blow-up-triangle-factors?version=1"
+license: "CC-BY-4.0"
